@@ -4,151 +4,155 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Heebo:wght@300;400;500&display=swap" rel="stylesheet">
+<title>דורית – טיפול רגשי</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
+:root {
+  --bg: #fff7f2;
+  --primary: #e07a5f;
+  --text: #5a3e36;
+  --light: #ffffff;
+}
+
 body {
-    margin: 0;
-    font-family: 'Heebo', sans-serif;
-    background: linear-gradient(#F7F5FA, #EEF2F9);
-    color: #3A3A3A;
-    line-height: 1.8;
+  margin: 0;
+  font-family: 'Assistant', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
 }
 
-.container {
-    max-width: 820px;
-    margin: auto;
-    padding: 50px 20px;
+/* HERO */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
 }
 
-h1, h2 {
-    font-family: 'Amatic SC', cursive;
-    color: #7E6AA2;
-    text-align: center;
+.hero h1 {
+  font-size: 64px;
+  margin: 0;
 }
 
-h1 {
-    font-size: 54px;
-    margin-bottom: 5px;
+.hero p {
+  font-size: 20px;
 }
 
-.subtitle {
-    text-align: center;
-    color: #6B7FA3;
-    font-size: 18px;
-    margin-bottom: 40px;
+/* SECTIONS */
+section {
+  background: var(--light);
+  padding: 40px;
+  margin: 30px auto;
+  border-radius: 16px;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
 }
 
-.section {
-    margin-bottom: 45px;
-}
-
-.box {
-    background: white;
-    padding: 30px;
-    border-radius: 16px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
-}
-
-ul {
-    padding-right: 20px;
-}
-
-.cta {
-    text-align: center;
-    margin-top: 50px;
-}
-
+/* BUTTON */
 .button {
-    background: linear-gradient(90deg, #B8A1C9, #A7C7E7);
-    color: white;
-    padding: 14px 30px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-size: 16px;
-    transition: 0.3s;
+  background: var(--primary);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
 }
 
-.button:hover {
-    opacity: 0.9;
+/* FOOTER */
+.contact {
+  text-align: center;
+  padding: 40px 20px;
 }
 
-.footer {
-    text-align: center;
-    margin-top: 60px;
-    font-size: 14px;
-    color: #777;
-}
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>בדרך</h1>
+    <p>
+      <!-- ✏️ עריכה חופשית -->
+      מרחב טיפולי לחיזוק, ריפוי וצמיחה  
+      <br>
+      כשיש מקום לעצור, להרגיש, ולהתחיל לנוע
+    </p>
 
-<h1>דורית כהן</h1>
-<div class="subtitle">עו"סית קלינית (MSW) | טיפול רגשי למבוגרים.ות ולצעירים.ות</div>
-
-<div class="section box">
-<p>
-יש רגעים שבהם משהו בפנים מבקש מקום.  
-לא תמיד יש לו מילים, לא תמיד הוא ברור — אבל הוא שם.
-</p>
-
-<p>
-אני מציעה מרחב טיפולי שמאפשר לעצור, להקשיב, ולהיות בקשר עם מה שמבקש לעלות — בקצב שלך.
-</p>
+    <a class="button" href="#contact">לתיאום שיחה ראשונית</a>
+  </div>
 </div>
 
-<div class="section">
-<h2>על הטיפול</h2>
-<div class="box">
-<p>
-אני עוסקת בטיפול רגשי פרטני בגישה דינמית, למבוגרים.ות ולצעירים.ות.  
-הטיפול מתמקד בהבנה עמוקה של העולם הפנימי, מערכות היחסים והדפוסים — מתוך מטרה לאפשר תנועה, הקלה ושינוי.
-</p>
+<!-- INTRO -->
+<section>
+  <h2>ברוכה/ברוך הבא</h2>
+  <p>
+    <!-- ✏️ עריכה -->
+    יש רגעים שבהם משהו בפנים מבקש שינוי.  
+    רגעים של עומס, בלבול, כאב או חיפוש אחר משמעות.  
+    <br><br>
+    אני כאן בשבילך – בדרך שלך.
+  </p>
+</section>
 
-<p>
-זהו תהליך שנבנה בתוך קשר — קשר המבוסס על אמון, הקשבה ורגישות.
-</p>
-</div>
-</div>
+<!-- APPROACH -->
+<section>
+  <h2>הגישה הטיפולית</h2>
+  <p>
+    <!-- ✏️ חשוב – כבר עדכנתי לפי מה שביקשת -->
+    גישה פסיכודינמית, עם אפשרות לשילוב כתיבה.  
+    טיפול שמאפשר חקירה עדינה של עולמך הפנימי,  
+    תוך יצירת מרחב בטוח ומכיל.
+  </p>
+</section>
 
-<div class="section">
-<h2>תחומי התמחות</h2>
-<div class="box">
-<ul>
-<li>טראומה</li>
-<li>טראומה מינית</li>
-<li>אלימות במשפחה</li>
-</ul>
-</div>
-</div>
+<!-- ABOUT -->
+<section>
+  <h2>מי אני</h2>
+  <p>
+    <!-- ✏️ עריכה -->
+    דורית – עובדת סוציאלית קלינית.  
+    מלווה נשים וגברים בתהליכים רגשיים של שינוי, אובדן וצמיחה.  
+    <br><br>
+    הטיפול עבורי הוא מפגש אנושי, בגובה העיניים,  
+    שבו אפשר להיות כפי שאתה/את.
+  </p>
+</section>
 
-<div class="section">
-<h2>מילים ככלי טיפולי</h2>
-<div class="box">
-<p>
-בכובע נוסף, אני מתרגמת מוסמכת, כותבת ומנחת סדנאות כתיבה.  
-העבודה עם שפה — על גווניה, שתיקותיה והניואנסים שלה — היא חלק בלתי נפרד ממי שאני.
-</p>
+<!-- CLINIC -->
+<section>
+  <h2>קליניקה</h2>
+  <p>
+    ינוב / פרדס חנה
+  </p>
+</section>
 
-<p>
-ניתן לשלב בטיפול גם ביבליותרפיה, בהתאם לצורכי הטיפול ולרצון המטופל.ת — כדרך נוספת לביטוי ולעיבוד.
-</p>
-</div>
-</div>
+<!-- CONTACT -->
+<div id="contact" class="contact">
 
-<div class="cta">
-<p>אם משהו כאן נגע בך — ייתכן שזה הזמן ליצור קשר</p>
-<a href="tel:0500000000" class="button">לתיאום שיחה</a>
-</div>
+  <h2>לתיאום שיחה ראשונית</h2>
 
-<div class="footer">
-📞 טלפון: 050-XXXXXXX <br>
-📧 מייל: your@email.com <br>
-📍 קליניקה: ________
-</div>
+  <a class="button"
+     href="https://wa.me/972507353674?text=היי דורית, אשמח לתאם שיחה ראשונית"
+     target="_blank">
+     📱 וואטסאפ
+  </a>
+
+  <p>📞 050-7353674</p>
+
+  <a class="button" href="mailto:doritct@gmail.com">
+    ✉️ מייל
+  </a>
 
 </div>
 
