@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>דורית – טיפול רגשי</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #fff7f2;
+  --primary: #e07a5f;
+  --text: #5a3e36;
+  --light: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Assistant', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* HERO */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 64px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+/* SECTIONS */
+section {
+  background: var(--light);
+  padding: 40px;
+  margin: 30px auto;
+  border-radius: 16px;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* BUTTON */
+.button {
+  background: var(--primary);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+.contact {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>בדרך</h1>
+    <p>
+      <!-- ✏️ עריכה חופשית -->
+      מרחב טיפולי לחיזוק, ריפוי וצמיחה  
+      <br>
+      כשיש מקום לעצור, להרגיש, ולהתחיל לנוע
+    </p>
+
+    <a class="button" href="#contact">לתיאום שיחה ראשונית</a>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section>
+  <h2>ברוכה/ברוך הבא</h2>
+  <p>
+    <!-- ✏️ עריכה -->
+    יש רגעים שבהם משהו בפנים מבקש שינוי.  
+    רגעים של עומס, בלבול, כאב או חיפוש אחר משמעות.  
+    <br><br>
+    אני כאן בשבילך – בדרך שלך.
+  </p>
+</section>
+
+<!-- APPROACH -->
+<section>
+  <h2>הגישה הטיפולית</h2>
+  <p>
+    <!-- ✏️ חשוב – כבר עדכנתי לפי מה שביקשת -->
+    גישה פסיכודינמית, עם אפשרות לשילוב כתיבה.  
+    טיפול שמאפשר חקירה עדינה של עולמך הפנימי,  
+    תוך יצירת מרחב בטוח ומכיל.
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <h2>מי אני</h2>
+  <p>
+    <!-- ✏️ עריכה -->
+    דורית – עובדת סוציאלית קלינית.  
+    מלווה נשים וגברים בתהליכים רגשיים של שינוי, אובדן וצמיחה.  
+    <br><br>
+    הטיפול עבורי הוא מפגש אנושי, בגובה העיניים,  
+    שבו אפשר להיות כפי שאתה/את.
+  </p>
+</section>
+
+<!-- CLINIC -->
+<section>
+  <h2>קליניקה</h2>
+  <p>
+    ינוב / פרדס חנה
+  </p>
+</section>
+
+<!-- CONTACT -->
+<div id="contact" class="contact">
+
+  <h2>לתיאום שיחה ראשונית</h2>
+
+  <a class="button"
+     href="https://wa.me/972507353674?text=היי דורית, אשמח לתאם שיחה ראשונית"
+     target="_blank">
+     📱 וואטסאפ
+  </a>
+
+  <p>📞 050-7353674</p>
+
+  <a class="button" href="mailto:doritct@gmail.com">
+    ✉️ מייל
+  </a>
+
+</div>
+
+</body>
+</html>
